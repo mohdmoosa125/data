@@ -1,6 +1,6 @@
 # Indian Law: Legislation, Law Books and Court Judgments (good-quality PDFs)
 
-84,565 English-language PDFs of Indian law. Every file comes from an official source: Government of India and State/UT websites, legislatures, Parliament, the Supreme Court, the High Courts, the National Judicial Academy, or IGNOU.
+190,674 English-language PDFs of Indian law. Every file comes from an official source: Government of India and State/UT websites, legislatures, Parliament, the Supreme Court, the High Courts, the National Judicial Academy, or IGNOU.
 
 | Folder | PDFs |
 |---|---|
@@ -15,7 +15,7 @@
 | 9 Law Books and Manuals | 383 |
 | 10 Law Commission Reports | 172 |
 | 11 Law Course Material | 667 |
-| 12 Court Judgments | 73,024 |
+| 12 Court Judgments | 179,133 |
 
 **States and UTs with Acts, Ordinances or Regulations (24):** Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Bihar, Dadra and Nagar Haveli and Daman and Diu, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Lakshadweep, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Puducherry, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, West Bengal.
 
@@ -23,9 +23,9 @@
 
 | Court | PDFs |
 |---|---|
-| High Court - Tamil Nadu | 18,961 |
-| High Court - West Bengal (Calcutta) | 17,645 |
-| High Court - Madhya Pradesh | 16,570 |
+| High Court - Madhya Pradesh | 95,431 |
+| High Court - Tamil Nadu | 34,784 |
+| High Court - West Bengal (Calcutta) | 29,070 |
 | High Court - Assam (Gauhati) | 5,563 |
 | High Court - Telangana | 4,459 |
 | High Court - Uttar Pradesh | 3,889 |
